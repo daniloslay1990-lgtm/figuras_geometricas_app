@@ -1,8 +1,4 @@
-"""
-Servicio Gestor de Áreas
-
-Coordina el cálculo de áreas de figuras geométricas.
-"""
+# Coordina el cálculo de áreas de figuras geométricas
 
 from modelos.figura_rectangular import FiguraRectangular
 from modelos.figura_circular import FiguraCircular

@@ -1,9 +1,4 @@
-"""
-Modelo Figura Circular
-
-Permite calcular el área de un círculo
-a partir de su radio.
-"""
+# Permite calcular el área de una figura circular
 
 from dataclasses import dataclass
 import math
